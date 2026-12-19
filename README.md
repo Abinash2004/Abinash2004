@@ -1,17 +1,17 @@
 # Hi, I'm Abinash Parida  
 
-### Systems & Product Engineering | Not A Vibe Coder
+### Systems & Product Engineer | Not A Vibe Coder
 
-Turning complex operations into fast, reliable solutions - AI speeds up the typing, fundamentals keep it standing.
+Turning complex operations into fast, reliable solutions—AI speeds up the typing, fundamentals keep it standing.
 
 ---
 
 ## Currently Building
 
-- **Automotive ERP** (`Vite`, `Apps Script`, `Sheets`, `Vercel`)  
+- **[Automotive ERP](https://github.com/Abinash2004/ERP-System)** (`Vite`, `Apps Script`, `Sheets`, `Vercel`)  
   Client trusted Sheets over a traditional DB, so I built a full ERP on top of it: automated ~80% of bank reconciliation and actively optimizing Apps Script read/write latency.
 
-- **Showroom CRM** (`Next.js`, `MongoDB Atlas`, `Vercel`)  
+- **[Showroom CRM](https://github.com/Abinash2004/showroom-crm)** (`Next.js`, `MongoDB Atlas`, `Vercel`)  
   Multi-branch showroom CRM tracking walk-in to purchase, with an immutable DB audit trail and branch-level isolation. Currently debugging 15–20s random production stalls.
 
 - **Tally → MongoDB Sync**  
