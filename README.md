@@ -1,22 +1,28 @@
 # Hi, I'm Abinash Parida  
 
-### Software Engineer | System & Product Engineering
+### Systems & Product Engineering | Not A Vibe Coder
 
-I enjoy understanding how things work, solving problems, and turning ideas into reliable solutions.
+Turning complex operations into fast, reliable solutions - AI speeds up the typing, fundamentals keep it standing.
 
 ---
 
-## Currently Learning
-- System Design Fundamentals
-- WebRTC & Real-Time Communication
-- Containerization & Deployment Pipelines
+## Currently Building
+
+- **Automotive ERP** (`Vite`, `Apps Script`, `Sheets`, `Vercel`)  
+  Client trusted Sheets over a traditional DB, so I built a full ERP on top of it: automated ~80% of bank reconciliation and actively optimizing Apps Script read/write latency.
+
+- **Showroom CRM** (`Next.js`, `MongoDB Atlas`, `Vercel`)  
+  Multi-branch showroom CRM tracking walk-in to purchase, with an immutable DB audit trail and branch-level isolation. Currently debugging 15–20s random production stalls.
+
+- **Tally → MongoDB Sync**  
+  Building an ingestion pipeline to mirror TallyPrime accounting and chassis-level batch data into a queryable, real-time reporting store.
 
 ---
 
 ## Languages and Tools  
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,cpp,python,nodejs,express,react,postgresql,mysql,mongodb,redis,docker,git,postman&perline=7" />
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,cpp,python,nodejs,express,react,nextjs,postgresql,mysql,mongodb,redis,docker,git&perline=7" />
 </a>
 
 ---
